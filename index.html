@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro</title>
+    <link rel="icon" type="image/png" href="foto-pomodoro.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="conteiner-principal">
+        <div class="decoracao-lacinho">🎀 ✨ 🎀</div>
+        <h1 class="titulo-site">Momento de Foco</h1>
+        <div class="abas-tempo">
+            <button id="botao-foco" class="aba ativa" onclick="mudarParaFoco()">Foco</button>
+            <button id="botao-pausa-curta" class="aba" onclick="mudarParaPausaCurta()">Pausa curta</button>
+            <button id="botao-pausa-longa" class="aba" onclick="mudarParaPausaLonga()">Pausa longa</button>
+        </div>
+        <div id="exibicao-tempo" class="cronometro">50:00</div>
+        <div class="controles">
+            <button id="botao-iniciar-pausar" class="botao-controle" onclick="alternarCronometro()">Iniciar</button>
+            <button id="botao-reiniciar" class="botao-controle" onclick="reiniciarCronometro()">Reiniciar</button>
+        </div>
+    </main>
+    <div id="modal-alarme" class="modal-alarme escondido">
+        <div class="modal-alarme-caixa">
+            <p id="modal-alarme-texto">O tempo acabou! Descanse ou volte ao foco. 🎀</p>
+            <button id="botao-ok-alarme" class="botao-controle" onclick="pararAlarme()">OK</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

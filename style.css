@@ -1,0 +1,151 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #F7EFE9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.conteiner-principal {
+    background-color: #FFF5F5;
+    border: 3px solid #E8C5C8;
+    border-radius: 25px;
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(232, 197, 200, 0.4);
+    margin: 20px;
+}
+
+.decoracao-lacinho {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.titulo-site {
+    color: #8C6A6C;
+    font-size: 28px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.abas-tempo {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+.aba {
+    background-color: #F0DCDE;
+    color: #8C6A6C;
+    border: none;
+    border-radius: 15px;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    flex: 1;
+}
+
+.aba:hover {
+    background-color: #E8C5C8;
+}
+
+.aba.ativa {
+    background-color: #D6A2A6;
+    color: #FFFFFF;
+}
+
+.cronometro {
+    font-size: 80px;
+    font-weight: bold;
+    color: #8C6A6C;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.controles {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.botao-controle {
+    background-color: #EAD8C9;
+    color: #705456;
+    border: 2px solid #D6C2B0;
+    border-radius: 20px;
+    padding: 12px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    min-width: 130px;
+}
+
+.botao-controle:hover {
+    background-color: #D6C2B0;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 450px) {
+    .abas-tempo {
+        flex-direction: column;
+    }
+
+    .cronometro {
+        font-size: 60px;
+    }
+
+    .controles {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .botao-controle {
+        width: 100%;
+    }
+}
+
+.modal-alarme {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-alarme.escondido {
+    display: none;
+}
+
+.modal-alarme-caixa {
+    background-color: #F7EFE9;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    max-width: 90%;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.modal-alarme-caixa p {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
